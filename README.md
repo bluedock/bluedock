@@ -19,12 +19,6 @@
 - 🐳 Everything ships in **Docker**; logs are read *before* the restart
 - 🌍 Persian & English
 
-### 🔭 Open source
-
-| Project | Contribution |
-|---|---|
-| [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) | Template variables for subscription remarks ([#7471](https://github.com/MHSanaei/3x-ui/pull/7471)) · recent-devices card on the public sub page ([#7484](https://github.com/MHSanaei/3x-ui/pull/7484)) |
-
 ### 🧰 Stack
 
 <p>
